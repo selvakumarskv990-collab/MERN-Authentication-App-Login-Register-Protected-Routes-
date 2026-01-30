@@ -1,9 +1,9 @@
-🔐 MERN Authentication App (Login • Register • Protected Routes)
+# 🔐 MERN Authentication App (Login • Register • Protected Routes)
 
-A full-stack MERN authentication application implementing JWT-based login & registration with protected routes.
+## A full-stack MERN authentication application implementing JWT-based login & registration with protected routes.
 Built to understand real-world authentication flow using React, Node.js, Express, MongoDB.
 
-🚀 Features
+ ## 🚀 Features
 
 User Registration
 
@@ -13,8 +13,8 @@ Logout functionality
 
 Secure API access
 
-🛠 Tech Stack
-Frontend
+ ## 🛠 Tech Stack
+ ##  Frontend
 
 React
 
@@ -24,7 +24,7 @@ Axios
 
 JavaScript (ES6+)
 
-Backend
+ ## Backend
 
 Node.js
 
@@ -42,7 +42,7 @@ CORS
 
 
 
-🔐 Authentication Flow
+ ## 🔐 Authentication Flow
 
 User registers with email & password
 
@@ -56,33 +56,32 @@ Token is sent in API headers as:
 
 Protected routes verify JWT before allowing access
 
-▶️ How to Run Locally
-1️⃣ Clone the repository
-git clone https://github.com/your-username/mern-auth-app.git
-cd mern-auth-app
+ ## ▶️ How to Run Locally
+1️⃣ Clone the repository  <br>
+git clone https://github.com/your-username/mern-auth-app.git  <br>
 
-2️⃣ Backend Setup
+ ## 2️⃣ Backend Setup
 cd server
 npm install
 
 
-Create a .env file:
+ ## Create a .env file:
 
-PORT=3000
-MONGO_URI=your_mongodb_connection_string
-JWT_SECRET=your_secret_key
+PORT=3000 <br>
+MONGO_URI=your_mongodb_connection_string <br>
+JWT_SECRET=your_secret_key <br>
 
 
-Start backend server:
+ ## Start backend server:
 
 node server
 
-3️⃣ Frontend Setup
-cd client
-npm install
-npm run dev
+ ## 3️⃣ Frontend Setup
+cd client  <br>
+npm install  <br>
+npm run dev  <br>
 
-🧠 Key Learnings
+ ## 🧠 Key Learnings
 
 JWT authentication & authorization
 
