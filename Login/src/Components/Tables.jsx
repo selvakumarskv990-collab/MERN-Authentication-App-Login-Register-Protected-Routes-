@@ -7,10 +7,10 @@ const Tables = () => {
 
   useEffect(() => {
     axios
-      .get("http://localhost:3000/tables",{
-        headers:{
-            Authorization: localStorage.getItem("authToken")
-        }
+      .get("http://localhost:3000/tables", {
+        headers: {
+          Authorization: localStorage.getItem("authToken"),
+        },
       })
       .then((res) => {
         setTableData(res.data);
@@ -19,6 +19,7 @@ const Tables = () => {
         console.log(err);
       });
   }, []);
+
   return (
     <div>
       <h1>Tables Page</h1>
